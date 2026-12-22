@@ -1,0 +1,13 @@
+.m2/
+target/
+node_modules/
+dist/
+build/
+.idea/
+.vscode/
+*.iml
+*.class
+*.log
+.env
+.env.*
+secrets.properties
